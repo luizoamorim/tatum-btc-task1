@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@tatumio/tatum": "^4.2.57",
+    "@tatumio/utxo-wallet-provider": "^1.0.7",
+    "dotenv": "^17.2.3",
+    "node-fetch": "^3.3.2"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
